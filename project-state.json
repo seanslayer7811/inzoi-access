@@ -1,0 +1,10 @@
+{
+  "scope": "NVDA menu companion through the official local game interface",
+  "version": "0.1.0",
+  "installed": "C:\\Users\\sean\\AppData\\Local\\Programs\\inZOI Access",
+  "next": "User opens inZOI Access shortcut, launches inZOI, presses Ctrl+Alt+M; inspect local last-menu.json and access.log after feedback",
+  "tests": "24 offline checks passed",
+  "liveTest": "Not performed: user launches game and tests",
+  "source": "C:\\Users\\sean\\Documents\\Codex\\2026-10-30\\continue-working-on-this\\work\\inzoi-access\\Access.cs",
+  "shortcut": "C:\\Users\\sean\\Desktop\\inZOI Access.lnk"
+}
